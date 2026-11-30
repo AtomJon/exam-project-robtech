@@ -141,7 +141,7 @@ void backAndTurn90()
 
   motors.setSpeeds(150, -150);       // turn right
   t = millis();
-  while (millis() - t < 850) {}     // for 1500 ms (TUNE THIS for 90 degrees)
+  while (millis() - t < 850) {}     // for 1500 ms
 
   motors.setSpeeds(0, 0);            // stop
 }
